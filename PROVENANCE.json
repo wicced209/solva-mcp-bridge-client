@@ -1,0 +1,80 @@
+{
+  "name": "mcp-bridge-client-example",
+  "version": "0.1.0",
+  "prepared_on": "2026-12-11",
+  "copyright": "Copyright 2026 Jesse Armando Martinez Junior",
+  "license": "Apache-2.0",
+  "trademark": "SOLVA is a reserved trademark of Jesse Armando Martinez Junior; no trademark rights granted.",
+  "scope": "Client-side example code only for the industry-MCP compatibility bridge at POST https://jesse-ai.onrender.com/mcp. CRSMCPAI (Context Reasoning System / Module Context Protocol Artificial Intelligence) own protocol is the private Module Context Protocol; the bridge is a compatibility surface only. No core source, ledger, blacklist, mirror package, grounding gate, owner machinery, corpus, or keys are included or licensed.",
+  "origin": "Prepared 2026-12-11 under the owner's open-source client-artifacts green light. Design was consulted with Jesse AI the same day; where consult figures differed from the live bridge, the live bridge verification in LIVE_PROOF.json governs.",
+  "live_verification": "LIVE_PROOF.json (2026-12-11): initialize, tools/list (40 tools, 7 free, 33 paid), free ledger_status status 200, unpaid seal_record returned dual-version x402 challenge, nothing charged. Zero settled payments as of 2026-12-11, stated in README.",
+  "hash_algorithm": "SHA3-512",
+  "manifest_note": "Every file in this repository except PROVENANCE.json itself, which cannot hash itself. Verify with hashlib.sha3_512 or openssl dgst -sha3-512.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 410,
+      "sha3_512": "ae3b36e9e0d5f53c3e5d38b95cc0d36b269ebcf4b2e4a3196362d7d298e5291996cc29190734652ac4d7556c45e568bf325a3a8f8851a1ee93b4174bdda9f53e"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 59,
+      "sha3_512": "ae705cf59659ded8ccc5416fa3f5a4758a9b24cc7ff6af8d9cd3e691c1b12f1d751a9fabef19eea8a856df015ec24eac115147e6f50c154f52cad6d9c055de28"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha3_512": "cacdb3350627166f556d5b129a58c3a7da664152af3a79df54bfef0594cf1df55f97024c2aa444fc655bb66f4d0cf5623004b239555950b91db3cbc159c3985b"
+    },
+    {
+      "path": "LIVE_PROOF.json",
+      "bytes": 1017,
+      "sha3_512": "0224d4cfe6c673f1dffbbd0da092dfe54e7b30d10ca1b0c007417e7085617d365957cd00a9c210f033adf529b2081eb678b98e87c41cdef6ad53c45a65a55785"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1045,
+      "sha3_512": "dcb081538a1f8e434337d4ebc037c222ae2b9d977789cfc9e7663044e8847616ab133e0ae4f0869554c03cefa9af85710a103c863841489c009d20c3c7480562"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5319,
+      "sha3_512": "d93e0d38c9df911a22f97a6a019de583a371b6e3db16fae950bf7efd99f75e2740e8ee5c6eb02f0275287a609e6e4123d1f6e01f193b318c29c96b6ec893c433"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1862,
+      "sha3_512": "fcbed4b79f7ef6b6ec6fc086e9c4b516d7f0240e2876fc90fd0ecbe858d71a65158ce38528b797c8f0524d969afc41bff98e2f13f879c06a142541119958c60b"
+    },
+    {
+      "path": "examples/javascript/mcp_bridge_client.mjs",
+      "bytes": 7716,
+      "sha3_512": "8f18362613d2bee10586f543c1e842d7fee244b134855ba7851465cf1fc078e137fa5152642aebf63396d52d6b82bf426c45d112b96316997c74d1954e07e310"
+    },
+    {
+      "path": "examples/javascript/package.json",
+      "bytes": 522,
+      "sha3_512": "646394c1d74c17f18cc04edbd57d3d3be12fd9cec2c91c024c7a8541448288570395b2845b9c8a1a4c1831ca0fca2241bf0974a26e9be48779f00fd6322e18cb"
+    },
+    {
+      "path": "examples/python/mcp_bridge_client.py",
+      "bytes": 9181,
+      "sha3_512": "099715c021edc89fc32ba231f65e12231f4a4565f8db221d7143713a2f16d23712ec4ac503b8a9c97cb6715120b90b7012b40939a42b8ffb83d553de8759102a"
+    },
+    {
+      "path": "tests/live_unpaid_proof.py",
+      "bytes": 2964,
+      "sha3_512": "e3b20f9bf279f9f3541633cfc66e202e39328eee0bea86a1132cd1ade367abd9f7b227f3ad5573b065ff16286f1708cc99a9c4b80e0af8ea306ba83045e6f3e0"
+    },
+    {
+      "path": "tests/test_javascript_client.mjs",
+      "bytes": 4704,
+      "sha3_512": "a582817318ea53c8861eba95efeb641fa3fb405c818e0500f7e06ee4d47b72603a23b240ecbb4a54482bc0656261c0c39f6c621284c94ae22a43a1a780e957f8"
+    },
+    {
+      "path": "tests/test_python_client.py",
+      "bytes": 5334,
+      "sha3_512": "8637dc792dd42adc06d486b0e024fc3040a6ad5d71ea6b3d7f772d935060ad9303c5b880f3afb5daba52dd4f538437cb68f838a168e7c2afdb30b1b1fd7121ef"
+    }
+  ]
+}

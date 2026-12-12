@@ -1,0 +1,23 @@
+{
+  "description": "Dated live proof summary from tests/live_unpaid_proof.py. The bridge is an industry-MCP compatibility bridge only; CRSMCPAI's own Module Context Protocol is private. No payment was signed and nothing was charged. Re-run the script for current values; tool counts and prices can change.",
+  "verified_on": "2026-12-11",
+  "command": "LIVE_BRIDGE_PROOF=1 python3 tests/live_unpaid_proof.py",
+  "result": {
+    "bridge_url": "https://jesse-ai.onrender.com/mcp",
+    "server_name": "solva-agent-api-mcp-bridge",
+    "protocol_version": "2025-03-26",
+    "tools_total": 40,
+    "tools_free": 7,
+    "tools_paid": 33,
+    "free_tool": "ledger_status",
+    "free_tool_status": 200,
+    "unpaid_paid_tool": "seal_record",
+    "unpaid_result": "payment_required",
+    "charged": false,
+    "challenge_v1_version": 1,
+    "challenge_v2_version": 2,
+    "challenge_network": "base",
+    "challenge_amount_atomic": "20000",
+    "challenge_pay_to": "redacted-in-summary; read it from the live challenge"
+  }
+}
