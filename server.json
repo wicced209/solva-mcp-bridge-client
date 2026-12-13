@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.wicced209/solva-mcp-bridge",
+  "title": "SOLVA MCP Bridge",
+  "description": "SOLVA Agent API MCP bridge: memory, tools, x402 payments. AWS primary, Render backup.",
+  "version": "1.0.1",
+  "websiteUrl": "https://18-225-79-249.sslip.io",
+  "repository": {
+    "url": "https://github.com/wicced209/solva-mcp-bridge-client",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://18-225-79-249.sslip.io/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://jesse-ai.onrender.com/mcp"
+    }
+  ]
+}
