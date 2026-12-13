@@ -1,0 +1,24 @@
+{
+  "service": "SOLVA / Jesse AI Agent API",
+  "version": "1.0.1",
+  "updated": "2026-12-12",
+  "primary": {
+    "provider": "AWS",
+    "base_url": "https://18-225-79-249.sslip.io",
+    "health_url": "https://18-225-79-249.sslip.io/health",
+    "mcp_url": "https://18-225-79-249.sslip.io/mcp",
+    "openapi_url": "https://18-225-79-249.sslip.io/openapi.json",
+    "llms_url": "https://18-225-79-249.sslip.io/llms.txt",
+    "agent_card_url": "https://18-225-79-249.sslip.io/.well-known/agent.json"
+  },
+  "backup": {
+    "provider": "Render",
+    "base_url": "https://jesse-ai.onrender.com",
+    "health_url": "https://jesse-ai.onrender.com/health",
+    "mcp_url": "https://jesse-ai.onrender.com/mcp",
+    "openapi_url": "https://jesse-ai.onrender.com/openapi.json",
+    "llms_url": "https://jesse-ai.onrender.com/llms.txt",
+    "agent_card_url": "https://jesse-ai.onrender.com/.well-known/agent.json"
+  },
+  "selection": "Use the AWS primary endpoint first; fall back to the Render backup only if AWS is unreachable."
+}
