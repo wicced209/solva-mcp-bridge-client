@@ -1,3 +1,14 @@
+
+
+## Endpoint pointers (updated 2026-12-12)
+
+- **Primary (AWS):** https://18-225-79-249.sslip.io
+- MCP bridge: https://18-225-79-249.sslip.io/mcp
+- Health: https://18-225-79-249.sslip.io/health
+- **Backup (Render):** https://jesse-ai.onrender.com
+- Backup MCP bridge: https://jesse-ai.onrender.com/mcp
+
+Use the AWS primary endpoint first; fall back to the Render backup only if AWS is unreachable. Machine-readable pointers are in `endpoints.json`, and the MCP registry entry is `server.json` (v1.0.1).
 # MCP Bridge Client Example
 
 Example clients, in Python and JavaScript, for the SOLVA Agent API
